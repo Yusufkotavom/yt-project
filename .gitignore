@@ -1,0 +1,38 @@
+# ── Assets (media besar, binary) ──
+assets/
+result/
+
+# ── Input data (bukan kode) ──
+input/
+link-yt.txt
+*.part
+*.ytdl
+
+# ── Media files di root ──
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.wav
+
+# ── Environment & cache ──
+.venv/
+env/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# ── Logs ──
+logs/
+bulk.log
+
+# ── Agent / tool config ──
+.codex
+.hermes/
+hermes_conversation_*.json
+
+# ── Miscellaneous ──
+https:/
+brainwave-rain/*.txt
+brainwave-rain/*.mp4
+brainwave-rain/*.mp3
